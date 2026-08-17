@@ -1,0 +1,1723 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1b257c">
+  <meta name="description" content="Tell JJ's Pools &amp; Spas about your concrete pool project in Bundaberg.">
+  <title>Concrete Pools Bundaberg | JJ's Pools &amp; Spas</title>
+  <style>
+    :root {
+      --navy: #1b257c;
+      --navy-dark: #11194f;
+      --navy-ink: #142541;
+      --aqua: #16cadb;
+      --aqua-dark: #037f9e;
+      --cyan: #03a6cf;
+      --wash: #f1fbfc;
+      --paper: #ffffff;
+      --ink: #333a40;
+      --muted: #626a70;
+      --line: #c8d8dc;
+      --line-dark: #91a9af;
+      --error: #b42318;
+      --error-wash: #fff1f0;
+      --success: #11745a;
+      --success-wash: #eaf8f2;
+      --shadow: 0 18px 46px rgba(20, 37, 65, 0.1);
+      --heading-font: "Montserrat", "Avenir Next", "Trebuchet MS", Arial, sans-serif;
+      --body-font: "DM Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 88px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--body-font);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    button,
+    a,
+    input,
+    select,
+    textarea {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    svg {
+      display: block;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    .container {
+      width: min(100% - 40px, 1140px);
+      margin-inline: auto;
+    }
+
+    .skip-link {
+      position: fixed;
+      top: 10px;
+      left: 10px;
+      z-index: 1000;
+      padding: 10px 14px;
+      transform: translateY(-160%);
+      background: var(--paper);
+      color: var(--navy);
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      min-height: 70px;
+      background: rgba(255, 255, 255, 0.97);
+      border-bottom: 3px solid var(--aqua);
+      box-shadow: 0 3px 14px rgba(20, 37, 65, 0.08);
+      backdrop-filter: blur(12px);
+    }
+
+    .header-inner {
+      min-height: 67px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+      color: var(--navy);
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      position: relative;
+      display: grid;
+      place-items: center;
+      width: 39px;
+      height: 39px;
+      flex: 0 0 auto;
+      overflow: hidden;
+      background: var(--navy);
+      color: var(--paper);
+      font-family: var(--heading-font);
+      font-size: 15px;
+      font-weight: 900;
+      letter-spacing: -0.05em;
+    }
+
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      right: -7px;
+      bottom: -8px;
+      width: 30px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--aqua);
+      transform: rotate(-12deg);
+    }
+
+    .brand-mark span {
+      position: relative;
+      z-index: 1;
+    }
+
+    .brand-copy {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .brand-name {
+      font-family: var(--heading-font);
+      font-size: 16px;
+      font-weight: 900;
+      letter-spacing: 0.025em;
+      white-space: nowrap;
+    }
+
+    .brand-service {
+      margin-top: 5px;
+      color: var(--aqua-dark);
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .header-phone {
+      min-height: 46px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 0 12px;
+      background: var(--aqua);
+      color: var(--navy-dark);
+      font-family: var(--heading-font);
+      font-size: 13px;
+      font-weight: 900;
+      line-height: 1;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 160ms ease, transform 160ms ease;
+    }
+
+    .header-phone:hover {
+      background: #4bd9e5;
+    }
+
+    .header-phone:active {
+      transform: translateY(1px);
+    }
+
+    .hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 88% 15%, rgba(22, 202, 219, 0.28), transparent 27%),
+        radial-gradient(circle at 6% 96%, rgba(3, 166, 207, 0.22), transparent 32%),
+        linear-gradient(132deg, var(--navy-dark) 0%, var(--navy) 54%, #075c78 100%);
+      color: var(--paper);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      top: -190px;
+      right: -150px;
+      width: 430px;
+      height: 430px;
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 52px rgba(255, 255, 255, 0.035),
+        0 0 0 108px rgba(255, 255, 255, 0.025);
+    }
+
+    .hero-grid {
+      display: grid;
+      align-items: center;
+      gap: 36px;
+      min-height: 650px;
+      padding-block: 56px 72px;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      color: var(--aqua);
+      font-family: var(--heading-font);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 0.15em;
+      line-height: 1.35;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 29px;
+      height: 3px;
+      flex: 0 0 auto;
+      background: currentColor;
+    }
+
+    .hero h1 {
+      max-width: 760px;
+      margin: 0;
+      font-family: var(--heading-font);
+      font-size: clamp(2.2rem, 10vw, 4.7rem);
+      font-weight: 800;
+      letter-spacing: -0.045em;
+      line-height: 0.99;
+      text-transform: uppercase;
+      text-wrap: balance;
+    }
+
+    .hero h1 span {
+      color: var(--aqua);
+    }
+
+    .hero-lead {
+      max-width: 620px;
+      margin: 24px 0 0;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 17px;
+      line-height: 1.65;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 15px 18px;
+      margin-top: 30px;
+    }
+
+    .primary-cta {
+      min-height: 55px;
+      width: 100%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 0 22px;
+      border: 2px solid var(--aqua);
+      background: var(--aqua);
+      color: var(--navy-dark);
+      font-family: var(--heading-font);
+      font-size: 14px;
+      font-weight: 900;
+      letter-spacing: 0.045em;
+      line-height: 1.1;
+      text-align: center;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+    }
+
+    .primary-cta:hover {
+      border-color: #4bd9e5;
+      background: #4bd9e5;
+    }
+
+    .primary-cta:active {
+      transform: translateY(1px);
+    }
+
+    .hero-microcopy {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 13px;
+      font-weight: 650;
+    }
+
+    .hero-art {
+      position: relative;
+      min-height: 252px;
+      padding: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.08);
+      box-shadow: 0 22px 60px rgba(5, 14, 48, 0.28);
+      transform: rotate(-1deg);
+    }
+
+    .hero-art::before,
+    .hero-art::after {
+      content: "";
+      position: absolute;
+      pointer-events: none;
+    }
+
+    .hero-art::before {
+      inset: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .hero-art::after {
+      top: -13px;
+      right: 23px;
+      width: 54px;
+      height: 27px;
+      border-top: 2px solid var(--aqua);
+      border-right: 2px solid var(--aqua);
+    }
+
+    .hero-art svg {
+      width: 100%;
+      height: auto;
+    }
+
+    .plan-tag {
+      position: absolute;
+      right: -7px;
+      bottom: 24px;
+      max-width: 210px;
+      padding: 11px 14px;
+      background: var(--paper);
+      color: var(--navy);
+      font-family: var(--heading-font);
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 0.07em;
+      line-height: 1.35;
+      text-transform: uppercase;
+      box-shadow: 0 9px 20px rgba(5, 14, 48, 0.22);
+    }
+
+    .trust-strip {
+      position: relative;
+      z-index: 2;
+      background: var(--paper);
+      border-bottom: 1px solid #deeaed;
+    }
+
+    .trust-grid {
+      display: grid;
+    }
+
+    .trust-item {
+      min-height: 80px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 17px 0;
+      border-bottom: 1px solid #e2ecef;
+    }
+
+    .trust-item:last-child {
+      border-bottom: 0;
+    }
+
+    .trust-icon {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      background: var(--wash);
+      color: var(--cyan);
+      border: 1px solid #c6f1f5;
+    }
+
+    .trust-item p {
+      margin: 0;
+      color: var(--navy-ink);
+      font-family: var(--heading-font);
+      font-size: 14px;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+
+    .form-section {
+      position: relative;
+      overflow: hidden;
+      padding: 68px 0 76px;
+      background:
+        linear-gradient(rgba(3, 166, 207, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(3, 166, 207, 0.035) 1px, transparent 1px),
+        var(--wash);
+      background-size: 34px 34px;
+    }
+
+    .form-section::before {
+      content: "";
+      position: absolute;
+      top: 110px;
+      left: -130px;
+      width: 260px;
+      height: 260px;
+      border: 42px solid rgba(22, 202, 219, 0.08);
+      border-radius: 50%;
+    }
+
+    .form-intro {
+      position: relative;
+      max-width: 790px;
+      margin: 0 auto 34px;
+      text-align: left;
+    }
+
+    .form-intro .eyebrow {
+      margin-bottom: 14px;
+      color: var(--cyan);
+    }
+
+    .form-intro h2 {
+      margin: 0;
+      color: var(--navy);
+      font-family: var(--heading-font);
+      font-size: clamp(2rem, 7vw, 3.25rem);
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1.08;
+      text-wrap: balance;
+    }
+
+    .form-intro > p:not(.eyebrow):not(.intro-note) {
+      max-width: 680px;
+      margin: 17px 0 0;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .intro-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin: 18px 0 0;
+      color: var(--navy-ink);
+      font-size: 13px;
+      font-weight: 750;
+    }
+
+    .intro-note svg {
+      color: var(--cyan);
+    }
+
+    .lead-form,
+    .success-panel {
+      position: relative;
+      width: min(100%, 790px);
+      margin-inline: auto;
+      background: var(--paper);
+      border: 1px solid #d8e5e8;
+      border-top: 5px solid var(--aqua);
+      box-shadow: var(--shadow);
+    }
+
+    .lead-form {
+      scroll-margin-top: 92px;
+      padding: 28px 20px 24px;
+    }
+
+    .required-note {
+      margin: 0 0 26px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: right;
+    }
+
+    .required-marker {
+      color: var(--error);
+      font-weight: 900;
+    }
+
+    .form-grouping + .form-grouping {
+      margin-top: 34px;
+      padding-top: 32px;
+      border-top: 1px solid #e1eaec;
+    }
+
+    .group-heading {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 19px;
+    }
+
+    .group-number {
+      width: 31px;
+      height: 31px;
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      background: var(--navy);
+      color: var(--paper);
+      font-family: var(--heading-font);
+      font-size: 11px;
+      font-weight: 900;
+    }
+
+    .group-heading h3 {
+      margin: 0;
+      color: var(--navy);
+      font-family: var(--heading-font);
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 19px;
+    }
+
+    .field {
+      min-width: 0;
+    }
+
+    .field-wide {
+      grid-column: 1 / -1;
+    }
+
+    .field-label,
+    .radio-fieldset legend {
+      display: block;
+      margin: 0 0 7px;
+      color: var(--navy-ink);
+      font-family: var(--heading-font);
+      font-size: 14px;
+      font-weight: 800;
+      line-height: 1.4;
+    }
+
+    .optional {
+      color: var(--muted);
+      font-family: var(--body-font);
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .form-control {
+      width: 100%;
+      min-height: 50px;
+      display: block;
+      padding: 11px 13px;
+      border: 1px solid var(--line-dark);
+      border-radius: 2px;
+      outline: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.45;
+      transition: border-color 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+    }
+
+    .form-control::placeholder {
+      color: #7c878b;
+      opacity: 1;
+    }
+
+    .form-control:hover {
+      border-color: #667f87;
+    }
+
+    .form-control:focus {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 4px rgba(3, 166, 207, 0.18);
+    }
+
+    .form-control.is-invalid {
+      border-color: var(--error);
+      background: #fffafa;
+      box-shadow: 0 0 0 3px rgba(180, 35, 24, 0.1);
+    }
+
+    select.form-control {
+      padding-right: 38px;
+      background-image:
+        linear-gradient(45deg, transparent 50%, var(--navy) 50%),
+        linear-gradient(135deg, var(--navy) 50%, transparent 50%);
+      background-position:
+        calc(100% - 19px) 22px,
+        calc(100% - 14px) 22px;
+      background-repeat: no-repeat;
+      background-size: 5px 5px, 5px 5px;
+      appearance: none;
+    }
+
+    textarea.form-control {
+      min-height: 126px;
+      resize: vertical;
+    }
+
+    .field-hint {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.45;
+    }
+
+    .field-error {
+      margin: 6px 0 0;
+      color: var(--error);
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .field-error:empty {
+      display: none;
+    }
+
+    .radio-fieldset {
+      min-width: 0;
+      margin: 0;
+      padding: 0;
+      border: 0;
+    }
+
+    .radio-options {
+      display: grid;
+      gap: 9px;
+    }
+
+    .radio-option {
+      position: relative;
+      min-height: 50px;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding: 10px 12px;
+      border: 1px solid var(--line-dark);
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 15px;
+      font-weight: 650;
+      line-height: 1.35;
+      cursor: pointer;
+      transition: border-color 150ms ease, background-color 150ms ease, box-shadow 150ms ease;
+    }
+
+    .radio-option:hover {
+      border-color: var(--cyan);
+      background: #f8feff;
+    }
+
+    .radio-option:has(input:checked) {
+      border-color: var(--cyan);
+      background: var(--wash);
+      box-shadow: inset 4px 0 0 var(--aqua);
+    }
+
+    .radio-option:focus-within {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 4px rgba(3, 166, 207, 0.18);
+    }
+
+    .radio-options.has-error .radio-option {
+      border-color: var(--error);
+      background: #fffafa;
+    }
+
+    .radio-option input,
+    .consent-box input {
+      width: 20px;
+      height: 20px;
+      flex: 0 0 auto;
+      margin: 0;
+      accent-color: var(--navy);
+    }
+
+    .consent-box {
+      margin-top: 32px;
+      padding: 17px;
+      border-left: 4px solid var(--aqua);
+      background: var(--wash);
+    }
+
+    .consent-label {
+      min-height: 44px;
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      color: var(--navy-ink);
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.5;
+      cursor: pointer;
+    }
+
+    .consent-label input {
+      margin-top: 1px;
+    }
+
+    .consent-label:has(input:focus-visible) {
+      outline: 3px solid rgba(3, 166, 207, 0.3);
+      outline-offset: 4px;
+    }
+
+    .consent-stop {
+      margin: 6px 0 0 31px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.4;
+    }
+
+    .request-error {
+      margin: 22px 0 12px;
+      padding: 12px 14px;
+      border-left: 4px solid var(--error);
+      background: var(--error-wash);
+      color: #7a1b14;
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+
+    .submit-button {
+      position: relative;
+      min-height: 55px;
+      width: 100%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 11px;
+      margin-top: 22px;
+      padding: 0 22px;
+      border: 2px solid var(--aqua);
+      border-radius: 0;
+      background: var(--aqua);
+      color: var(--navy-dark);
+      font-family: var(--heading-font);
+      font-size: 14px;
+      font-weight: 900;
+      letter-spacing: 0.045em;
+      line-height: 1.15;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease, opacity 160ms ease;
+    }
+
+    .request-error:not([hidden]) + .submit-button {
+      margin-top: 0;
+    }
+
+    .submit-button:hover:not(:disabled) {
+      border-color: var(--cyan);
+      background: var(--cyan);
+      color: var(--paper);
+    }
+
+    .submit-button:active:not(:disabled) {
+      transform: translateY(1px);
+    }
+
+    .submit-button:disabled {
+      cursor: wait;
+      opacity: 0.72;
+    }
+
+    .spinner {
+      width: 19px;
+      height: 19px;
+      border: 2px solid rgba(17, 25, 79, 0.28);
+      border-top-color: var(--navy-dark);
+      border-radius: 50%;
+      animation: spin 720ms linear infinite;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .form-footnote {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 7px;
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.45;
+      text-align: center;
+    }
+
+    .form-footnote svg {
+      margin-top: 2px;
+      flex: 0 0 auto;
+      color: var(--success);
+    }
+
+    .success-panel {
+      min-height: 430px;
+      display: grid;
+      place-items: center;
+      padding: 46px 24px;
+      outline: 0;
+      text-align: center;
+    }
+
+    .success-inner {
+      max-width: 540px;
+    }
+
+    .success-icon {
+      width: 72px;
+      height: 72px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 24px;
+      border: 1px solid #ace4d3;
+      border-radius: 50%;
+      background: var(--success-wash);
+      color: var(--success);
+    }
+
+    .success-panel h3 {
+      margin: 0;
+      color: var(--navy);
+      font-family: var(--heading-font);
+      font-size: clamp(1.8rem, 7vw, 2.6rem);
+      font-weight: 850;
+      letter-spacing: -0.035em;
+      line-height: 1.1;
+    }
+
+    .success-panel p {
+      margin: 17px auto 0;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .success-panel .success-small {
+      margin-top: 13px;
+      font-size: 14px;
+    }
+
+    .success-panel a {
+      color: var(--navy);
+      font-weight: 800;
+      text-underline-offset: 3px;
+    }
+
+    .site-footer {
+      background: var(--navy-dark);
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .footer-main {
+      display: grid;
+      gap: 25px;
+      padding-block: 36px 30px;
+    }
+
+    .footer-brand .brand-name {
+      color: var(--paper);
+      font-size: 19px;
+    }
+
+    .footer-brand p {
+      margin: 8px 0 0;
+      color: rgba(255, 255, 255, 0.58);
+      font-size: 13px;
+    }
+
+    .footer-list {
+      display: grid;
+      gap: 9px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .footer-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 14px;
+    }
+
+    .footer-list svg {
+      margin-top: 4px;
+      flex: 0 0 auto;
+      color: var(--aqua);
+    }
+
+    .footer-list a {
+      color: var(--paper);
+      text-decoration-color: rgba(22, 202, 219, 0.5);
+      text-underline-offset: 3px;
+    }
+
+    .footer-hours-title {
+      margin: 0 0 7px;
+      color: var(--aqua);
+      font-family: var(--heading-font);
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    .footer-hours p {
+      margin: 0;
+      color: var(--paper);
+      font-size: 14px;
+    }
+
+    .footer-bottom {
+      min-height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .demo-notice {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.48);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    :focus-visible {
+      outline: 3px solid #ffd75a;
+      outline-offset: 3px;
+    }
+
+    .form-control:focus-visible,
+    .radio-option input:focus-visible,
+    .consent-box input:focus-visible {
+      outline: 0;
+    }
+
+    @media (min-width: 520px) {
+      .primary-cta {
+        width: auto;
+        min-width: 250px;
+      }
+
+      .hero-art {
+        min-height: 315px;
+      }
+
+      .lead-form {
+        padding: 38px 34px 32px;
+      }
+
+      .radio-options {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .radio-option {
+        align-items: flex-start;
+      }
+    }
+
+    @media (min-width: 720px) {
+      .header-phone {
+        min-width: 190px;
+        font-size: 15px;
+      }
+
+      .brand-mark {
+        width: 44px;
+        height: 44px;
+      }
+
+      .brand-name {
+        font-size: 19px;
+      }
+
+      .brand-service {
+        font-size: 10px;
+      }
+
+      .trust-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .trust-item {
+        min-height: 106px;
+        padding: 20px 23px;
+        border-right: 1px solid #e2ecef;
+        border-bottom: 0;
+      }
+
+      .trust-item:first-child {
+        padding-left: 0;
+      }
+
+      .trust-item:last-child {
+        padding-right: 0;
+        border-right: 0;
+      }
+
+      .form-section {
+        padding-block: 88px 100px;
+      }
+
+      .form-intro {
+        margin-bottom: 42px;
+      }
+
+      .lead-form {
+        padding: 46px 48px 40px;
+      }
+
+      .form-grid.two-column {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .footer-main {
+        grid-template-columns: 1.2fr 1fr 0.8fr;
+        align-items: start;
+        padding-block: 44px 36px;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.08fr) minmax(370px, 0.92fr);
+        gap: 62px;
+        min-height: 650px;
+        padding-block: 76px 88px;
+      }
+
+      .hero-art {
+        min-height: 0;
+      }
+
+      .hero-lead {
+        font-size: 18px;
+      }
+
+      .plan-tag {
+        right: -20px;
+        bottom: 38px;
+      }
+    }
+
+    @media (max-width: 370px) {
+      .container {
+        width: min(100% - 28px, 1140px);
+      }
+
+      .brand-copy {
+        display: none;
+      }
+
+      .header-phone {
+        padding-inline: 10px;
+        font-size: 12px;
+      }
+
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .hero-grid {
+        min-height: 610px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="JJ's Pools and Spas, back to top">
+        <span class="brand-mark" aria-hidden="true"><span>JJ</span></span>
+        <span class="brand-copy">
+          <span class="brand-name">JJ'S POOLS</span>
+          <span class="brand-service">&amp; Spas · Bundaberg</span>
+        </span>
+      </a>
+
+      <a class="header-phone" href="tel:+61741550274" aria-label="Call JJ's Pools and Spas on 07 4155 0274">
+        <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none">
+          <path d="M7.1 3.5 9.4 8a1.4 1.4 0 0 1-.34 1.66l-1.4 1.17a14.1 14.1 0 0 0 5.5 5.5l1.17-1.4A1.4 1.4 0 0 1 16 14.6l4.5 2.3a1.4 1.4 0 0 1 .72 1.52l-.3 1.54A2.55 2.55 0 0 1 18.4 22C9.34 22 2 14.66 2 5.6a2.55 2.55 0 0 1 2.04-2.5l1.54-.31a1.4 1.4 0 0 1 1.52.72Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>07 4155 0274</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Built for Bundaberg backyards</p>
+          <h1 id="hero-title">Concrete pools, <span>designed and built</span> in Bundaberg.</h1>
+          <p class="hero-lead">Bring us your ideas, your block and your wish list. Our family team can shape the design, manage the build and keep the whole project moving.</p>
+          <div class="hero-actions">
+            <a class="primary-cta" href="#lead-form">
+              <span>Tell us about your pool</span>
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <p class="hero-microcopy">
+              <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M8.5 12.2 10.8 14.5 15.8 9.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              About two minutes to complete
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 620 430" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="pool-water" x1="170" y1="95" x2="450" y2="335" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#7CE8EF"/>
+                <stop offset="1" stop-color="#03A6CF"/>
+              </linearGradient>
+              <pattern id="plan-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+                <path d="M28 0H0V28" stroke="white" stroke-opacity=".09" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect x="12" y="12" width="596" height="406" fill="url(#plan-grid)"/>
+            <path d="M113 70h108M113 70v45M507 361H399M507 361v-45" stroke="white" stroke-opacity=".48" stroke-width="2"/>
+            <path d="M151 126c21-46 72-66 122-48l157 56c48 17 71 72 49 118l-29 61c-22 47-78 67-125 45l-150-70c-57-27-78-98-47-153l23-39Z" fill="url(#pool-water)" stroke="white" stroke-width="8"/>
+            <path d="M157 160c55-14 88 29 134 21 52-9 70-51 136-22M134 210c55-13 92 29 138 22 54-9 79-51 155-18M151 265c49-13 79 27 122 22 55-6 85-50 168-16M185 315c37-11 61 17 96 18 47 2 79-30 126-23" stroke="white" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="102" cy="330" r="39" stroke="#16CADB" stroke-width="3"/>
+            <circle cx="102" cy="330" r="25" stroke="white" stroke-opacity=".4" stroke-width="2"/>
+            <path d="M501 91h45M523.5 68.5v45M508 76l31 31M539 76l-31 31" stroke="#16CADB" stroke-width="2" stroke-linecap="round"/>
+            <path d="M73 153h43M73 165h29M493 284h54M506 296h41" stroke="white" stroke-opacity=".52" stroke-width="2"/>
+          </svg>
+          <div class="plan-tag">Concrete, shaped for your block</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Why choose JJ's Pools and Spas">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M3 11.2 12 4l9 7.2V21h-6v-5.8H9V21H3v-9.8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M8.4 8.3C8.4 6.5 10.8 6 12 7.7c1.2-1.7 3.6-1.2 3.6.6 0 1.7-1.8 2.8-3.6 4.1-1.8-1.3-3.6-2.4-3.6-4.1Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <p>Family owned since 1994</p>
+        </div>
+
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="m4 8 8-4 8 4-8 4-8-4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="m4 12 8 4 8-4M4 16l8 4 8-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <p>Concrete pool specialists</p>
+        </div>
+
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M5 3h10l4 4v14H5V3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M15 3v5h4M8.5 13l2.1 2.1 4.9-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <p>Design, build and project management</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="form-section" aria-labelledby="enquiry-heading">
+      <div class="container">
+        <div class="form-intro">
+          <p class="eyebrow">Start the conversation</p>
+          <h2 id="enquiry-heading">Let's get a feel for your backyard.</h2>
+          <p>A few practical details will help us understand your site, the pool you have in mind and when you would like to get started.</p>
+          <p class="intro-note">
+            <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M12 7v5l3.2 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            No plans or exact measurements needed.
+          </p>
+        </div>
+
+        <form id="lead-form" class="lead-form" novalidate>
+          <p class="required-note"><span class="required-marker" aria-hidden="true">*</span> Required fields</p>
+
+          <div class="form-grouping">
+            <div class="group-heading">
+              <span class="group-number" aria-hidden="true">01</span>
+              <h3>Your details</h3>
+            </div>
+
+            <div class="form-grid two-column">
+              <div class="field">
+                <label class="field-label" for="name">Full name <span class="required-marker" aria-hidden="true">*</span></label>
+                <input class="form-control" id="name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="name-error">
+                <p class="field-error" id="name-error"></p>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="mobile">Mobile <span class="required-marker" aria-hidden="true">*</span></label>
+                <input class="form-control" id="mobile" name="mobile" type="tel" inputmode="tel" autocomplete="tel" maxlength="24" placeholder="04XX XXX XXX" required aria-describedby="mobile-hint mobile-error">
+                <p class="field-hint" id="mobile-hint">Australian mobile numbers only.</p>
+                <p class="field-error" id="mobile-error"></p>
+              </div>
+
+              <div class="field field-wide">
+                <label class="field-label" for="email">Email <span class="optional">(optional)</span></label>
+                <input class="form-control" id="email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="254" aria-describedby="email-error">
+                <p class="field-error" id="email-error"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-grouping">
+            <div class="group-heading">
+              <span class="group-number" aria-hidden="true">02</span>
+              <h3>Your property and pool</h3>
+            </div>
+
+            <div class="form-grid two-column">
+              <div class="field">
+                <label class="field-label" for="suburb">Suburb or town <span class="required-marker" aria-hidden="true">*</span></label>
+                <input class="form-control" id="suburb" name="suburb" type="text" autocomplete="address-level2" maxlength="100" required aria-describedby="suburb-error">
+                <p class="field-error" id="suburb-error"></p>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="property_type">Property type <span class="required-marker" aria-hidden="true">*</span></label>
+                <select class="form-control" id="property_type" name="property_type" required aria-describedby="property_type-error">
+                  <option value="" selected disabled>Select one</option>
+                  <option value="New build">New build</option>
+                  <option value="Existing home, good side access">Existing home, good side access</option>
+                  <option value="Existing home, tight or unknown access">Existing home, tight or unknown access</option>
+                </select>
+                <p class="field-error" id="property_type-error"></p>
+              </div>
+
+              <div class="field field-wide">
+                <label class="field-label" for="size_notes">Rough size or style in mind <span class="optional">(optional)</span></label>
+                <textarea class="form-control" id="size_notes" name="size_notes" maxlength="600" placeholder="For example: a lap pool, compact plunge pool, or family pool with an integrated spa." aria-describedby="size_notes-hint size_notes-error"></textarea>
+                <p class="field-hint" id="size_notes-hint">An early idea is plenty — it does not need to be final.</p>
+                <p class="field-error" id="size_notes-error"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-grouping">
+            <div class="group-heading">
+              <span class="group-number" aria-hidden="true">03</span>
+              <h3>Timing</h3>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label class="field-label" for="timeframe">Timeframe <span class="required-marker" aria-hidden="true">*</span></label>
+                <select class="form-control" id="timeframe" name="timeframe" required aria-describedby="timeframe-error">
+                  <option value="" selected disabled>Select one</option>
+                  <option value="As soon as possible">As soon as possible</option>
+                  <option value="Next 3 months">Next 3 months</option>
+                  <option value="3 to 6 months">3 to 6 months</option>
+                  <option value="6 to 12 months">6 to 12 months</option>
+                  <option value="Just researching">Just researching</option>
+                </select>
+                <p class="field-error" id="timeframe-error"></p>
+              </div>
+
+              <fieldset class="radio-fieldset field-wide" id="quotes_received_group" aria-describedby="quotes_received-error">
+                <legend>Have you had a builder out to quote yet? <span class="required-marker" aria-hidden="true">*</span></legend>
+                <div class="radio-options" data-radio-group="quotes_received">
+                  <label class="radio-option">
+                    <input type="radio" name="quotes_received" value="Not yet" required aria-describedby="quotes_received-error">
+                    <span>Not yet</span>
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="quotes_received" value="One quote" required aria-describedby="quotes_received-error">
+                    <span>One quote</span>
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="quotes_received" value="Two or more quotes" required aria-describedby="quotes_received-error">
+                    <span>Two or more quotes</span>
+                  </label>
+                </div>
+                <p class="field-error" id="quotes_received-error"></p>
+              </fieldset>
+
+              <div class="field field-wide">
+                <label class="field-label" for="notes">Anything else we should know? <span class="optional">(optional)</span></label>
+                <textarea class="form-control" id="notes" name="notes" maxlength="1000" placeholder="Tell us about access, the slope of your block, landscaping ideas or anything else that may help." aria-describedby="notes-error"></textarea>
+                <p class="field-error" id="notes-error"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="consent-box">
+            <label class="consent-label" for="consent">
+              <input id="consent" name="consent" type="checkbox" required aria-describedby="consent-stop consent-error">
+              <span>I agree to be contacted by SMS and phone about this enquiry. <span class="required-marker" aria-hidden="true">*</span></span>
+            </label>
+            <p class="consent-stop" id="consent-stop">You can reply STOP at any time.</p>
+            <p class="field-error" id="consent-error"></p>
+          </div>
+
+          <div class="request-error" id="form-error" role="alert" aria-live="polite" aria-atomic="true" hidden></div>
+
+          <button class="submit-button" id="submit-button" type="submit">
+            <span id="submit-idle">Send my pool enquiry</span>
+            <span id="submit-loading" hidden>Sending enquiry…</span>
+            <span class="spinner" id="submit-spinner" aria-hidden="true" hidden></span>
+          </button>
+
+          <p class="form-footnote">
+            <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none">
+              <path d="M7 10V8a5 5 0 0 1 10 0v2M6 10h12v10H6V10Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Your details will only be used to respond to this enquiry.
+          </p>
+        </form>
+
+        <template id="success-template">
+          <section class="success-panel" tabindex="-1" aria-labelledby="success-heading" aria-live="polite">
+            <div class="success-inner">
+              <div class="success-icon" aria-hidden="true">
+                <svg width="35" height="35" viewBox="0 0 24 24" fill="none">
+                  <path d="m5 12.5 4.2 4.2L19 6.9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 id="success-heading">Thanks — your enquiry is on its way.</h3>
+              <p>You'll get a text in the next few seconds so we can keep things moving.</p>
+              <p class="success-small">Need to speak with us sooner? Call <a href="tel:+61741550274">07 4155 0274</a>.</p>
+            </div>
+          </section>
+        </template>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <div class="brand-name">JJ'S POOLS &amp; SPAS</div>
+        <p>Concrete pool builders in Bundaberg, Queensland.</p>
+      </div>
+
+      <ul class="footer-list" aria-label="Contact details">
+        <li>
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M7.1 3.5 9.4 8a1.4 1.4 0 0 1-.34 1.66l-1.4 1.17a14.1 14.1 0 0 0 5.5 5.5l1.17-1.4A1.4 1.4 0 0 1 16 14.6l4.5 2.3a1.4 1.4 0 0 1 .72 1.52l-.3 1.54A2.55 2.55 0 0 1 18.4 22C9.34 22 2 14.66 2 5.6a2.55 2.55 0 0 1 2.04-2.5l1.54-.31a1.4 1.4 0 0 1 1.52.72Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <a href="tel:+61741550274">07 4155 0274</a>
+        </li>
+        <li>
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M3 6h18v12H3V6Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <a href="mailto:jjpools@bigpond.com">jjpools@bigpond.com</a>
+        </li>
+        <li>
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8"/>
+          </svg>
+          <span>Bundaberg QLD 4670</span>
+        </li>
+      </ul>
+
+      <div class="footer-hours">
+        <p class="footer-hours-title">Business hours</p>
+        <p>Mon to Fri<br>9:00am to 4:30pm</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="demo-notice" id="demo-notice" hidden>Demonstration build</p>
+    </div>
+  </footer>
+
+  <script>
+const WEBHOOK_URL = "REPLACE_ME";
+const SHOW_DEMO_NOTICE = true;
+
+(() => {
+  const form = document.getElementById("lead-form");
+  const submitButton = document.getElementById("submit-button");
+  const submitIdle = document.getElementById("submit-idle");
+  const submitLoading = document.getElementById("submit-loading");
+  const submitSpinner = document.getElementById("submit-spinner");
+  const formError = document.getElementById("form-error");
+  const successTemplate = document.getElementById("success-template");
+  const demoNotice = document.getElementById("demo-notice");
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let isSubmitting = false;
+
+  const fields = {
+    name: document.getElementById("name"),
+    mobile: document.getElementById("mobile"),
+    email: document.getElementById("email"),
+    suburb: document.getElementById("suburb"),
+    property_type: document.getElementById("property_type"),
+    size_notes: document.getElementById("size_notes"),
+    timeframe: document.getElementById("timeframe"),
+    notes: document.getElementById("notes"),
+    consent: document.getElementById("consent")
+  };
+
+  demoNotice.hidden = !SHOW_DEMO_NOTICE;
+
+  function normaliseAustralianMobile(value) {
+    const compact = value.replace(/\s/g, "");
+
+    if (/^04\d{8}$/.test(compact)) {
+      return `+61${compact.slice(1)}`;
+    }
+
+    if (/^4\d{8}$/.test(compact)) {
+      return `+61${compact}`;
+    }
+
+    if (/^\+614\d{8}$/.test(compact)) {
+      return compact;
+    }
+
+    return "";
+  }
+
+  function setFieldError(control, message) {
+    const error = document.getElementById(`${control.name}-error`);
+
+    if (message) {
+      control.classList.add("is-invalid");
+      control.setAttribute("aria-invalid", "true");
+      error.textContent = message;
+      return false;
+    }
+
+    control.classList.remove("is-invalid");
+    control.removeAttribute("aria-invalid");
+    error.textContent = "";
+    return true;
+  }
+
+  function setRadioError(message) {
+    const options = document.querySelector('[data-radio-group="quotes_received"]');
+    const fieldset = document.getElementById("quotes_received_group");
+    const radios = form.querySelectorAll('input[name="quotes_received"]');
+    const error = document.getElementById("quotes_received-error");
+
+    options.classList.toggle("has-error", Boolean(message));
+    error.textContent = message;
+
+    if (message) {
+      fieldset.setAttribute("aria-invalid", "true");
+      radios.forEach((radio) => radio.setAttribute("aria-invalid", "true"));
+      return false;
+    }
+
+    fieldset.removeAttribute("aria-invalid");
+    radios.forEach((radio) => radio.removeAttribute("aria-invalid"));
+    return true;
+  }
+
+  function validateField(control) {
+    const value = control.value.trim();
+
+    switch (control.name) {
+      case "name":
+        return setFieldError(control, value ? "" : "Please enter your full name.");
+      case "mobile":
+        if (!value) {
+          return setFieldError(control, "Please enter your mobile number.");
+        }
+        return setFieldError(
+          control,
+          normaliseAustralianMobile(value) ? "" : "Enter an Australian mobile such as 0412 345 678."
+        );
+      case "email":
+        return setFieldError(
+          control,
+          !value || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) ? "" : "Please enter a valid email address."
+        );
+      case "suburb":
+        return setFieldError(control, value ? "" : "Please enter your suburb or town.");
+      case "property_type":
+        return setFieldError(control, value ? "" : "Please choose the property type.");
+      case "timeframe":
+        return setFieldError(control, value ? "" : "Please choose a timeframe.");
+      case "consent":
+        return setFieldError(
+          control,
+          control.checked ? "" : "Please agree to SMS and phone contact before sending."
+        );
+      default:
+        return setFieldError(control, "");
+    }
+  }
+
+  function validateForm() {
+    let firstInvalid = null;
+    const controlsToValidate = [
+      fields.name,
+      fields.mobile,
+      fields.email,
+      fields.suburb,
+      fields.property_type,
+      fields.timeframe
+    ];
+
+    controlsToValidate.forEach((control) => {
+      if (!validateField(control) && !firstInvalid) {
+        firstInvalid = control;
+      }
+    });
+
+    const selectedQuote = form.querySelector('input[name="quotes_received"]:checked');
+    if (!setRadioError(selectedQuote ? "" : "Please tell us how many quotes you have received.") && !firstInvalid) {
+      firstInvalid = form.querySelector('input[name="quotes_received"]');
+    }
+
+    if (!validateField(fields.consent) && !firstInvalid) {
+      firstInvalid = fields.consent;
+    }
+
+    if (firstInvalid) {
+      firstInvalid.focus({ preventScroll: true });
+      firstInvalid.scrollIntoView({
+        behavior: prefersReducedMotion.matches ? "auto" : "smooth",
+        block: "center"
+      });
+      return false;
+    }
+
+    return true;
+  }
+
+  function setLoading(loading) {
+    isSubmitting = loading;
+    submitButton.disabled = loading;
+    submitButton.setAttribute("aria-busy", String(loading));
+    form.setAttribute("aria-busy", String(loading));
+    submitIdle.hidden = loading;
+    submitLoading.hidden = !loading;
+    submitSpinner.hidden = !loading;
+  }
+
+  function clearRequestError() {
+    formError.hidden = true;
+    formError.textContent = "";
+  }
+
+  function showRequestError() {
+    formError.textContent = "We couldn't send your enquiry just now. Your details are still here — please try again.";
+    formError.hidden = false;
+  }
+
+  form.addEventListener("input", (event) => {
+    const control = event.target;
+
+    if (control.matches("input:not([type='radio']), textarea") && control.getAttribute("aria-invalid") === "true") {
+      validateField(control);
+    }
+  });
+
+  form.addEventListener("change", (event) => {
+    const control = event.target;
+
+    if (control.matches('input[name="quotes_received"]')) {
+      setRadioError("");
+      return;
+    }
+
+    if (control.matches("select, input[type='checkbox']")) {
+      validateField(control);
+    }
+  });
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    if (isSubmitting) {
+      return;
+    }
+
+    clearRequestError();
+
+    if (!validateForm()) {
+      return;
+    }
+
+    const formData = new FormData(form);
+    const payload = {
+      source: "landing_page",
+      submitted_at: new Date().toISOString(),
+      page_url: window.location.href,
+      name: fields.name.value.trim(),
+      mobile: normaliseAustralianMobile(fields.mobile.value),
+      email: fields.email.value.trim(),
+      suburb: fields.suburb.value.trim(),
+      property_type: fields.property_type.value,
+      size_notes: fields.size_notes.value.trim(),
+      timeframe: fields.timeframe.value,
+      quotes_received: formData.get("quotes_received") || "",
+      notes: fields.notes.value.trim(),
+      consent: true
+    };
+
+    console.log(payload);
+    setLoading(true);
+
+    try {
+      const response = await fetch(WEBHOOK_URL, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(payload)
+      });
+
+      if (!response.ok) {
+        throw new Error(`Webhook returned HTTP ${response.status}`);
+      }
+
+      const successPanel = successTemplate.content.firstElementChild.cloneNode(true);
+      form.replaceWith(successPanel);
+      successPanel.focus({ preventScroll: true });
+      successPanel.scrollIntoView({
+        behavior: prefersReducedMotion.matches ? "auto" : "smooth",
+        block: "center"
+      });
+    } catch (error) {
+      console.error("Enquiry submission failed:", error);
+      showRequestError();
+    } finally {
+      isSubmitting = false;
+      if (submitButton.isConnected) {
+        setLoading(false);
+      }
+    }
+  });
+})();
+  </script>
+</body>
+</html>
